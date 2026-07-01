@@ -1,0 +1,13 @@
+{
+  "name": "@ai-media/orchestrator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@ai-media/db": "workspace:*",
+    "@ai-media/types": "workspace:*",
+    "@ai-media/validator": "workspace:*",
+    "@ai-media/shared": "workspace:*",
+    "@ai-media/ai": "workspace:*"
+  }
+}
